@@ -1,4 +1,4 @@
-# Hi, I'm Joachim 👋
+# Hi, I'm Joachim!
 **AWS Certified Solutions Architect – Associate | IT Support Engineer**
 
 I am a cloud enthusiast focused on building secure, scalable, and resilient cloud architectures. I leverage hands-on automation and Infrastructure as Code (IaC) to solve real-world infrastructure challenges.
