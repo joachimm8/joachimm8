@@ -17,7 +17,7 @@ I am a cloud enthusiast focused on building secure, scalable, and resilient clou
 | Project Name | Stack | Description | Repo Link |
 | :--- | :--- | :--- | :--- |
 | **1. Highly Available VPC Infrastructure** | Terraform, EC2, ALB, VPC | Multi-AZ resilient web application environment with auto-scaling. |[View Code](https://github.com/joachimm8/aws-terraform-multi-az-vpc)|
-| **2. Serverless Data Pipeline** | S3, Lambda, DynamoDB, SNS | Event-driven image processing and automated notification system. | *[Coming Soon]* |
+| **2. Serverless Data Pipeline** | S3, Lambda, DynamoDB, SNS | Event-driven image processing and automated notification system. | _View Code |(https://github.com/joachimm8/aws-terraform-serverless-pipeline/tree/main)
 | **3. Cloud Observability & Health Guard** | CloudWatch, Route 53, SNS | End-to-end monitoring, health checks, and automated alerting stack. | *[Coming Soon]* |
 
 ---
